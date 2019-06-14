@@ -8,4 +8,4 @@ Welcome to the Ruinization wiki!
 1. MIT Problem Set 1 lessons
 * ps1a
 * ps1b
-* ps1c
+* [ps1c](https://github.com/Fantus77/Ruinization/wiki/ps1c)
